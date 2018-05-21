@@ -11,9 +11,3 @@ Ideas that I would like to look at:
 * Borrowing - Allow a user to designate files that could be "borrowed".  This could include the idea of the length of time for borrowing, limit borrowing to online reading and not downloading, limit the number of users who can borrow a file, etc.
 * Tagging/Rating - Users should be able to add tags to help organize content.  They should also be able to rate the files (stars? likes?)
 * Archive, Reading, Read - Users should be able to Archive files so that they do not appear on their shelf or in the common library.  They should be able to indicate that they are currently reading a file, or if they have already read the file.
-
-
-***
-
-Technology
-Design Considerations
